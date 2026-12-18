@@ -4,7 +4,7 @@ Solutions of the problems I Practice
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 1 | 1 | 1 | 3 |
+| 1 | 2 | 1 | 4 |
 <!-- stats:end -->
 
 ## Problems
@@ -12,6 +12,7 @@ Solutions of the problems I Practice
 <!-- problems:start -->
 | # | Title | Difficulty | Topics | Solution |
 |---|---|---|---|---|
+| 0099 | [Recover Binary Search Tree](https://leetcode.com/problems/recover-binary-search-tree/) | Medium | Tree, Depth-First Search, Binary Search Tree, Binary Tree | [C++](Tree/0099-recover-binary-search-tree/solution.cpp) |
 | 0173 | [Binary Search Tree Iterator](https://leetcode.com/problems/binary-search-tree-iterator/) | Medium | Stack, Tree, Design, Binary Search Tree, Binary Tree, Iterator | [C++](Stack/0173-binary-search-tree-iterator/solution.cpp) |
 | 0653 | [Two Sum IV - Input is a BST](https://leetcode.com/problems/two-sum-iv-input-is-a-bst/) | Easy | Hash Table, Two Pointers, Tree, Depth-First Search, Breadth-First Search, Binary Search Tree, Binary Tree | [C++](Hash-Table/0653-two-sum-iv-input-is-a-bst/solution.cpp) |
 | 0992 | [Subarrays with K Different Integers](https://leetcode.com/problems/subarrays-with-k-different-integers/) | Hard | Array, Hash Table, Sliding Window, Counting | [C++](Array/0992-subarrays-with-k-different-integers/solution.cpp) |
