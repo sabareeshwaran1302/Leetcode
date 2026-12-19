@@ -4,7 +4,7 @@ Solutions of the problems I Practice
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 3 | 2 | 1 | 6 |
+| 4 | 2 | 1 | 7 |
 <!-- stats:end -->
 
 ## Problems
@@ -13,6 +13,7 @@ Solutions of the problems I Practice
 | # | Title | Difficulty | Topics | Solution |
 |---|---|---|---|---|
 | 0099 | [Recover Binary Search Tree](https://leetcode.com/problems/recover-binary-search-tree/) | Medium | Tree, Depth-First Search, Binary Search Tree, Binary Tree | [C++](Tree/0099-recover-binary-search-tree/solution.cpp) |
+| 0169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Easy | Array, Hash Table, Divide and Conquer, Sorting, Counting, Boyer–Moore Majority Vote Algorithm | [C++](Array/0169-majority-element/solution.cpp) |
 | 0173 | [Binary Search Tree Iterator](https://leetcode.com/problems/binary-search-tree-iterator/) | Medium | Stack, Tree, Design, Binary Search Tree, Binary Tree, Iterator | [C++](Stack/0173-binary-search-tree-iterator/solution.cpp) |
 | 0268 | [Missing Number](https://leetcode.com/problems/missing-number/) | Easy | Array, Hash Table, Math, Binary Search, Bit Manipulation, Sorting | [C++](Array/0268-missing-number/solution.cpp) |
 | 0283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Array, Two Pointers | [C++](Array/0283-move-zeroes/solution.cpp) |
