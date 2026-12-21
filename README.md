@@ -4,7 +4,7 @@ Solutions of the problems I Practice
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 4 | 2 | 1 | 7 |
+| 4 | 3 | 1 | 8 |
 <!-- stats:end -->
 
 ## Problems
@@ -12,6 +12,7 @@ Solutions of the problems I Practice
 <!-- problems:start -->
 | # | Title | Difficulty | Topics | Solution |
 |---|---|---|---|---|
+| 0054 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | Medium | Array, Matrix, Simulation | [C++](Array/0054-spiral-matrix/solution.cpp) |
 | 0099 | [Recover Binary Search Tree](https://leetcode.com/problems/recover-binary-search-tree/) | Medium | Tree, Depth-First Search, Binary Search Tree, Binary Tree | [C++](Tree/0099-recover-binary-search-tree/solution.cpp) |
 | 0169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Easy | Array, Hash Table, Divide and Conquer, Sorting, Counting, Boyer–Moore Majority Vote Algorithm | [C++](Array/0169-majority-element/solution.cpp) |
 | 0173 | [Binary Search Tree Iterator](https://leetcode.com/problems/binary-search-tree-iterator/) | Medium | Stack, Tree, Design, Binary Search Tree, Binary Tree, Iterator | [C++](Stack/0173-binary-search-tree-iterator/solution.cpp) |
