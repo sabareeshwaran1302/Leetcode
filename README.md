@@ -4,7 +4,7 @@ Solutions of the problems I Practice
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 6 | 4 | 1 | 11 |
+| 6 | 5 | 1 | 12 |
 <!-- stats:end -->
 
 ## Problems
@@ -12,6 +12,7 @@ Solutions of the problems I Practice
 <!-- problems:start -->
 | # | Title | Difficulty | Topics | Solution |
 |---|---|---|---|---|
+| 0048 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | Medium | Array, Math, Matrix | [C++](Array/0048-rotate-image/solution.cpp) |
 | 0054 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | Medium | Array, Matrix, Simulation | [C++](Array/0054-spiral-matrix/solution.cpp) |
 | 0099 | [Recover Binary Search Tree](https://leetcode.com/problems/recover-binary-search-tree/) | Medium | Tree, Depth-First Search, Binary Search Tree, Binary Tree | [C++](Tree/0099-recover-binary-search-tree/solution.cpp) |
 | 0118 | [Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/) | Easy | Array, Dynamic Programming | [C++](Array/0118-pascals-triangle/solution.cpp) |
