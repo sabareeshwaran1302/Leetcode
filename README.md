@@ -4,7 +4,7 @@ Solutions of the problems I Practice
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 6 | 6 | 1 | 13 |
+| 7 | 6 | 1 | 14 |
 <!-- stats:end -->
 
 ## Problems
@@ -12,6 +12,7 @@ Solutions of the problems I Practice
 <!-- problems:start -->
 | # | Title | Difficulty | Topics | Solution |
 |---|---|---|---|---|
+| 0001 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Array, Hash Table | [C++](Array/0001-two-sum/solution.cpp) |
 | 0048 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | Medium | Array, Math, Matrix | [C++](Array/0048-rotate-image/solution.cpp) |
 | 0054 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | Medium | Array, Matrix, Simulation | [C++](Array/0054-spiral-matrix/solution.cpp) |
 | 0073 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) | Medium | Array, Hash Table, Matrix | [C++](Array/0073-set-matrix-zeroes/solution.cpp) |
