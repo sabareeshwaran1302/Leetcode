@@ -4,7 +4,7 @@ Solutions of the problems I Practice
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 7 | 11 | 1 | 19 |
+| 7 | 12 | 1 | 20 |
 <!-- stats:end -->
 
 ## Problems
@@ -26,6 +26,7 @@ Solutions of the problems I Practice
 | 0119 | [Pascal's Triangle II](https://leetcode.com/problems/pascals-triangle-ii/) | Easy | Array, Dynamic Programming | [C++](Array/0119-pascals-triangle-ii/solution.cpp) |
 | 0169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Easy | Array, Hash Table, Divide and Conquer, Sorting, Counting, Boyer–Moore Majority Vote Algorithm | [C++](Array/0169-majority-element/solution.cpp) |
 | 0173 | [Binary Search Tree Iterator](https://leetcode.com/problems/binary-search-tree-iterator/) | Medium | Stack, Tree, Design, Binary Search Tree, Binary Tree, Iterator | [C++](Stack/0173-binary-search-tree-iterator/solution.cpp) |
+| 0229 | [Majority Element II](https://leetcode.com/problems/majority-element-ii/) | Medium | Array, Hash Table, Sorting, Counting, Boyer–Moore Majority Vote Algorithm | [C++](Array/0229-majority-element-ii/solution.cpp) |
 | 0268 | [Missing Number](https://leetcode.com/problems/missing-number/) | Easy | Array, Hash Table, Math, Binary Search, Bit Manipulation, Sorting | [C++](Array/0268-missing-number/solution.cpp) |
 | 0283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Array, Two Pointers | [C++](Array/0283-move-zeroes/solution.cpp) |
 | 0653 | [Two Sum IV - Input is a BST](https://leetcode.com/problems/two-sum-iv-input-is-a-bst/) | Easy | Hash Table, Two Pointers, Tree, Depth-First Search, Breadth-First Search, Binary Search Tree, Binary Tree | [C++](Hash-Table/0653-two-sum-iv-input-is-a-bst/solution.cpp) |
