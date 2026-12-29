@@ -4,7 +4,7 @@ Solutions of the problems I Practice
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 7 | 12 | 1 | 20 |
+| 7 | 12 | 2 | 21 |
 <!-- stats:end -->
 
 ## Problems
@@ -29,6 +29,7 @@ Solutions of the problems I Practice
 | 0229 | [Majority Element II](https://leetcode.com/problems/majority-element-ii/) | Medium | Array, Hash Table, Sorting, Counting, Boyer–Moore Majority Vote Algorithm | [C++](Array/0229-majority-element-ii/solution.cpp) |
 | 0268 | [Missing Number](https://leetcode.com/problems/missing-number/) | Easy | Array, Hash Table, Math, Binary Search, Bit Manipulation, Sorting | [C++](Array/0268-missing-number/solution.cpp) |
 | 0283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Array, Two Pointers | [C++](Array/0283-move-zeroes/solution.cpp) |
+| 0493 | [Reverse Pairs](https://leetcode.com/problems/reverse-pairs/) | Hard | Array, Binary Search, Divide and Conquer, Binary Indexed Tree, Segment Tree, Merge Sort, Ordered Set, Treap | [C++](Array/0493-reverse-pairs/solution.cpp) |
 | 0653 | [Two Sum IV - Input is a BST](https://leetcode.com/problems/two-sum-iv-input-is-a-bst/) | Easy | Hash Table, Two Pointers, Tree, Depth-First Search, Breadth-First Search, Binary Search Tree, Binary Tree | [C++](Hash-Table/0653-two-sum-iv-input-is-a-bst/solution.cpp) |
 | 0992 | [Subarrays with K Different Integers](https://leetcode.com/problems/subarrays-with-k-different-integers/) | Hard | Array, Hash Table, Sliding Window, Counting | [C++](Array/0992-subarrays-with-k-different-integers/solution.cpp) |
 | 2149 | [Rearrange Array Elements by Sign](https://leetcode.com/problems/rearrange-array-elements-by-sign/) | Medium | Array, Two Pointers, Simulation | [C++](Array/2149-rearrange-array-elements-by-sign/solution.cpp) |
