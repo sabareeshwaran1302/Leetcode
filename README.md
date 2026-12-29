@@ -4,7 +4,7 @@ Solutions of the problems I Practice
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 7 | 13 | 2 | 22 |
+| 8 | 13 | 2 | 23 |
 <!-- stats:end -->
 
 ## Problems
@@ -21,6 +21,7 @@ Solutions of the problems I Practice
 | 0054 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | Medium | Array, Matrix, Simulation | [C++](Array/0054-spiral-matrix/solution.cpp) |
 | 0073 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) | Medium | Array, Hash Table, Matrix | [C++](Array/0073-set-matrix-zeroes/solution.cpp) |
 | 0075 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Medium | Array, Two Pointers, Sorting, Quicksort, Bubble Sort | [C++](Array/0075-sort-colors/solution.cpp) |
+| 0088 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | Array, Two Pointers, Sorting | [C++](Array/0088-merge-sorted-array/solution.cpp) |
 | 0099 | [Recover Binary Search Tree](https://leetcode.com/problems/recover-binary-search-tree/) | Medium | Tree, Depth-First Search, Binary Search Tree, Binary Tree | [C++](Tree/0099-recover-binary-search-tree/solution.cpp) |
 | 0118 | [Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/) | Easy | Array, Dynamic Programming | [C++](Array/0118-pascals-triangle/solution.cpp) |
 | 0119 | [Pascal's Triangle II](https://leetcode.com/problems/pascals-triangle-ii/) | Easy | Array, Dynamic Programming | [C++](Array/0119-pascals-triangle-ii/solution.cpp) |
