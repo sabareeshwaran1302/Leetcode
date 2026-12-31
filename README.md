@@ -4,7 +4,7 @@ Solutions of the problems I Practice
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 8 | 15 | 2 | 25 |
+| 8 | 16 | 2 | 26 |
 <!-- stats:end -->
 
 ## Problems
@@ -13,6 +13,7 @@ Solutions of the problems I Practice
 | # | Title | Difficulty | Topics | Solution |
 |---|---|---|---|---|
 | 0001 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Array, Hash Table | [C++](Array/0001-two-sum/solution.cpp) |
+| 0005 | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | Medium | Two Pointers, String, Dynamic Programming, Manacher | [C++](Two-Pointers/0005-longest-palindromic-substring/solution.cpp) |
 | 0008 | [String to Integer (atoi)](https://leetcode.com/problems/string-to-integer-atoi/) | Medium | String | [C++](String/0008-string-to-integer-atoi/solution.cpp) |
 | 0015 | [3Sum](https://leetcode.com/problems/3sum/) | Medium | Array, Two Pointers, Sorting | [C++](Array/0015-3sum/solution.cpp) |
 | 0018 | [4Sum](https://leetcode.com/problems/4sum/) | Medium | Array, Two Pointers, Sorting | [C++](Array/0018-4sum/solution.cpp) |
