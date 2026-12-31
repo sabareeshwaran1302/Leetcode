@@ -4,7 +4,7 @@ Solutions of the problems I Practice
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 8 | 16 | 2 | 26 |
+| 8 | 17 | 2 | 27 |
 <!-- stats:end -->
 
 ## Problems
@@ -37,5 +37,6 @@ Solutions of the problems I Practice
 | 0493 | [Reverse Pairs](https://leetcode.com/problems/reverse-pairs/) | Hard | Array, Binary Search, Divide and Conquer, Binary Indexed Tree, Segment Tree, Merge Sort, Ordered Set, Treap | [C++](Array/0493-reverse-pairs/solution.cpp) |
 | 0653 | [Two Sum IV - Input is a BST](https://leetcode.com/problems/two-sum-iv-input-is-a-bst/) | Easy | Hash Table, Two Pointers, Tree, Depth-First Search, Breadth-First Search, Binary Search Tree, Binary Tree | [C++](Hash-Table/0653-two-sum-iv-input-is-a-bst/solution.cpp) |
 | 0992 | [Subarrays with K Different Integers](https://leetcode.com/problems/subarrays-with-k-different-integers/) | Hard | Array, Hash Table, Sliding Window, Counting | [C++](Array/0992-subarrays-with-k-different-integers/solution.cpp) |
+| 1781 | [Sum of Beauty of All Substrings](https://leetcode.com/problems/sum-of-beauty-of-all-substrings/) | Medium | Hash Table, String, Counting | [C++](Hash-Table/1781-sum-of-beauty-of-all-substrings/solution.cpp) |
 | 2149 | [Rearrange Array Elements by Sign](https://leetcode.com/problems/rearrange-array-elements-by-sign/) | Medium | Array, Two Pointers, Simulation | [C++](Array/2149-rearrange-array-elements-by-sign/solution.cpp) |
 <!-- problems:end -->
