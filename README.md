@@ -4,7 +4,7 @@ Solutions of the problems I Practice
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 8 | 17 | 2 | 27 |
+| 8 | 18 | 2 | 28 |
 <!-- stats:end -->
 
 ## Problems
@@ -31,6 +31,7 @@ Solutions of the problems I Practice
 | 0152 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) | Medium | Array, Dynamic Programming | [C++](Array/0152-maximum-product-subarray/solution.cpp) |
 | 0169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Easy | Array, Hash Table, Divide and Conquer, Sorting, Counting, Boyer–Moore Majority Vote Algorithm | [C++](Array/0169-majority-element/solution.cpp) |
 | 0173 | [Binary Search Tree Iterator](https://leetcode.com/problems/binary-search-tree-iterator/) | Medium | Stack, Tree, Design, Binary Search Tree, Binary Tree, Iterator | [C++](Stack/0173-binary-search-tree-iterator/solution.cpp) |
+| 0215 | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Medium | Array, Divide and Conquer, Sorting, Heap (Priority Queue), Quickselect | [C++](Array/0215-kth-largest-element-in-an-array/solution.cpp) |
 | 0229 | [Majority Element II](https://leetcode.com/problems/majority-element-ii/) | Medium | Array, Hash Table, Sorting, Counting, Boyer–Moore Majority Vote Algorithm | [C++](Array/0229-majority-element-ii/solution.cpp) |
 | 0268 | [Missing Number](https://leetcode.com/problems/missing-number/) | Easy | Array, Hash Table, Math, Binary Search, Bit Manipulation, Sorting | [C++](Array/0268-missing-number/solution.cpp) |
 | 0283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Array, Two Pointers | [C++](Array/0283-move-zeroes/solution.cpp) |
